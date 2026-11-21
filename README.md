@@ -16,7 +16,7 @@
 
 <!-- Animated Professional Roles -->
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=23&duration=2500&pause=1200&color=00D9FF&center=true&vCenter=true&width=850&height=50&lines=AI+Engineer;Multi-Agent+Systems+Developer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=23&duration=2500&pause=1200&color=00D9FF&center=true&vCenter=true&width=850&height=50&lines=AI+Software+Engineer;Multi-Agent+Systems+Developer" />
 
 <br/><br/>
 
