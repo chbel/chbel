@@ -18,11 +18,11 @@
 
 ## About me
 
-I build AI systems that are meant to run in production, not just in a notebook.
+I'm an AI engineering student at the National Engineering School of Sousse (ENISO), working on applied AI systems with a focus on agentic architectures, retrieval-augmented generation, and the backend infrastructure that supports them.
 
-My work sits where modern AI meets solid software engineering: agents that are orchestrated and controlled, retrieval that is reliable, and backends that scale. I care less about wiring a model to an API and more about what happens around it: evaluation, failure handling, and clear execution paths.
+My approach is grounded in software engineering fundamentals: clear system boundaries, observable behavior, and components that can be tested and evaluated independently. I'm particularly interested in how LLM-based systems are orchestrated, constrained, and measured, from tool execution and agent coordination to retrieval quality and response evaluation.
 
-For me, good AI engineering is measured by one thing: the system keeps working when real users and real edge cases show up.
+I aim to design AI applications that are reliable, maintainable, and built with deployment in mind from the start.
 
 ## Current focus
 
